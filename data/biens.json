@@ -1,6 +1,6 @@
 {
   "source": "bienici",
-  "generatedAt": "2026-12-04T05:01:28.397Z",
+  "generatedAt": "2026-12-05T12:58:31.466Z",
   "count": 10,
   "biens": [
     {
@@ -1246,7 +1246,7 @@
         }
       ],
       "publicationDate": null,
-      "modificationDate": "2026-11-08T02:26:02.232Z",
+      "modificationDate": "2026-12-05T02:29:00.514Z",
       "firstSeenAt": "2026-06-23T13:27:41.215Z",
       "previousPrice": 390000,
       "priceChangedAt": "2026-09-08T08:34:59.105Z",
